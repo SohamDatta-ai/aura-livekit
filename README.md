@@ -1,11 +1,7 @@
 # Real-time Speech-to-Text in LiveKit with AssemblyAI
 
-This repository contains a minimal example of how to use AssemblyAI's real-time transcription API with LiveKit. See the companion blog [**How to add real-time Speech-to-Text to your LiveKit application**](https://www.assemblyai.com/blog/livekit-realtime-speech-to-text) for a full walkthrough.
+This repository contains a minimal example of how to use AssemblyAI's real-time transcription API with LiveKit. 
 
-https://github.com/user-attachments/assets/8ff6d224-bbd6-4f5e-8d68-719b95f8a337
-
-
-See the companion blog for more detailed instructions on how to set up and run this example, but here is the general overview:
 
 1. Clone this repository and `cd` into it
 2. Rename `.env.example` to `.env`
